@@ -1,0 +1,96 @@
+/* General layout */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f5f7;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #003566;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+}
+
+/* Navbar */
+.navbar {
+    background: #001d3d;
+    padding: 10px;
+    text-align: center;
+}
+
+.navbar a {
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+    margin: 0 5px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.navbar a:hover {
+    background: #ffc300;
+    color: black;
+}
+
+/* Page container */
+.container {
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #00000025;
+}
+
+/* Beautiful table design */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #003566;
+    color: white;
+    text-align: left;
+}
+
+tr:hover {
+    background: #f1f1f1;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 15px;
+    background: #003566;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffc300;
+    color: black;
+}
+
+/* Cards */
+.card {
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+}
